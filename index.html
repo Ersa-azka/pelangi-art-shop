@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>document.documentElement.className += " js";</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pelangi — Custom Solid Teak Furniture, Handmade in Bali</title>
+<meta name="description" content="Pelangi crafts bespoke solid-teak furniture by hand in Bali for villas and boutique properties. Sofas, chairs, tables, storage and bedframes — made to order.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="interactions.css">
+<link id="gfont-Cabin" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500;600&display=swap">
+<!-- Favicon: brand arc mark -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0 0 24 24'%3E%3Crect%20width='24'%20height='24'%20rx='5'%20fill='%23241C13'/%3E%3Cpath%20d='M4 19a8 8 0 0 1 16 0' stroke='%23946B2C' stroke-width='1.8' fill='none'/%3E%3Cpath%20d='M7.5 19a4.5 4.5 0 0 1 9 0' stroke='%23B0843F' stroke-width='1.8' fill='none'/%3E%3Cpath%20d='M10.5 19a1.5 1.5 0 0 1 3 0' stroke='%23C9A668' stroke-width='1.8' fill='none'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#241C13">
+<!-- Social / Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pelangi Art Shop">
+<meta property="og:title" content="Pelangi Art Shop — Custom Solid Teak Furniture, Handmade in Bali">
+<meta property="og:description" content="Bespoke solid-teak furniture, handmade in Bali for villas and boutique properties. Sofas, chairs, tables, storage and bedframes — made to order.">
+<meta property="og:image" content="media/catalog/sofas.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pelangi Art Shop — Custom Solid Teak Furniture, Handmade in Bali">
+<meta name="twitter:description" content="Bespoke solid-teak furniture, handmade in Bali for villas and boutique properties.">
+<meta name="twitter:image" content="media/catalog/sofas.jpg">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header over-hero">
+  <nav class="nav">
+    <a class="brand" href="index.html" aria-label="Pelangi Art Shop — home">
+      <svg class="mark" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="width: 25px; height: 27px">
+        <path d="M2 20a10 10 0 0 1 20 0" stroke="#946B2C" stroke-width="2.1"/>
+        <path d="M6 20a6 6 0 0 1 12 0" stroke="#B0843F" stroke-width="2.1"/>
+        <path d="M10 20a2 2 0 0 1 4 0" stroke="#C9A668" stroke-width="2.1"/>
+      </svg>
+      Pelangi Art Shop
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active" data-i18n="nav.home">Home</a></li>
+      <li><a href="index.html#about" data-i18n="nav.about">About</a></li>
+      <li><a href="index.html#process" data-i18n="nav.process">Craftsmanship</a></li>
+      <li><a href="catalog.html" data-i18n="nav.catalog">Catalog</a></li>
+      <li><a href="gallery.html" data-i18n="nav.gallery">Projects</a></li>
+      <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="lang-toggle desktop">
+        <button data-lang="en" class="on">EN</button>
+        <button data-lang="id">ID</button>
+      </div>
+      <a class="btn btn-wa desktop" data-wa="general" href="#">
+        <svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.4-5.6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-1.9-1.2 7.3 7.3 0 0 1-1.4-1.7c-.1-.2 0-.4.1-.5l.4-.4.2-.4v-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.2.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.4-.2Z"/></svg>
+        <span data-i18n="nav.wa">WhatsApp</span>
+      </a>
+      <button class="nav-toggle" aria-label="Menu"><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<!-- mobile menu -->
+<div class="mobile-menu">
+  <a href="index.html"><span data-i18n="nav.home">Home</span><span class="idx">01</span></a>
+  <a href="index.html#about"><span data-i18n="nav.about">About</span><span class="idx">02</span></a>
+  <a href="index.html#process"><span data-i18n="nav.process">Craftsmanship</span><span class="idx">03</span></a>
+  <a href="catalog.html"><span data-i18n="nav.catalog">Catalog</span><span class="idx">04</span></a>
+  <a href="gallery.html"><span data-i18n="nav.gallery">Projects</span><span class="idx">05</span></a>
+  <a href="contact.html"><span data-i18n="nav.contact">Contact</span><span class="idx">06</span></a>
+  <div class="mm-cta">
+    <div class="lang-toggle" style="margin-bottom:18px">
+      <button data-lang="en" class="on">EN</button>
+      <button data-lang="id">ID</button>
+    </div>
+    <a class="btn btn-wa" data-wa="general" href="#" style="width:100%;justify-content:center">
+      <svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.4-5.6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-1.9-1.2 7.3 7.3 0 0 1-1.4-1.7c-.1-.2 0-.4.1-.5l.4-.4.2-.4v-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.2.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.4-.2Z"/></svg>
+      <span data-i18n="nav.wa">WhatsApp</span>
+    </a>
+  </div>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <video class="hero-bg" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+    <source src="media/hero.mp4" type="video/mp4">
+  </video>
+  <div class="hero-scrim"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow reveal" data-i18n="hero.eyebrow" style="font-family: Cabin; gap: 9px; color: rgb(201, 166, 104); font-size: 10px">Solid Teak · Handmade in Bali</p>
+      <h1 class="reveal" data-d="1" data-i18n="hero.title" data-i18n-html>Heirloom furniture,<br>carved from <em class="serif-italic">solid teak</em>.</h1>
+      <p class="lead reveal" data-d="2" data-i18n="hero.lead">Bespoke pieces for villas and boutique properties — built by hand from grade-A Javanese teak, finished to last generations.</p>
+      <div class="hero-cta reveal" data-d="3">
+        <a class="btn btn-wa" data-wa="general" href="#" style="background-color: rgb(43, 149, 44)">
+          <svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.4-5.6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-1.9-1.2 7.3 7.3 0 0 1-1.4-1.7c-.1-.2 0-.4.1-.5l.4-.4.2-.4v-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.2.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.4-.2Z"/></svg>
+          <span data-i18n="hero.cta1">Discuss your piece</span>
+        </a>
+        <a class="btn btn-ghost" href="catalog.html" data-i18n="hero.cta2">Explore the catalog</a>
+      </div>
+      <div class="hero-stats reveal" data-d="4">
+        <div class="hero-stat"><div class="n" data-i18n="hero.s1n">20+ yrs</div><div class="l" data-i18n="hero.s1l">Joinery craft</div></div>
+        <div class="hero-stat"><div class="n" data-i18n="hero.s2n">Grade A</div><div class="l" data-i18n="hero.s2l">Solid teak only</div></div>
+        <div class="hero-stat"><div class="n" data-i18n="hero.s3n">100%</div><div class="l" data-i18n="hero.s3l">Made to order</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint"><span class="bar"></span>Scroll</div>
+</section>
+
+<!-- ============ TRUST / LOGO MARQUEE ============ -->
+<div class="trust" style="padding: 15px 0px 31px">
+  <div class="trust-head reveal">
+    <span class="trust-label" data-i18n="trust.label" data-i18n-html>Trusted by the island's <span class="accent">most celebrated</span><br>villas &amp; resorts</span>
+  </div>
+  <div class="marquee">
+    <div class="marquee-track">
+      <div class="logo-item"><span class="logo-name">Amankila</span><span class="logo-sub">Manggis</span></div>
+      <div class="logo-item"><span class="logo-name">COMO Uma</span><span class="logo-sub">Ubud</span></div>
+      <div class="logo-item"><span class="logo-name">Four Seasons</span><span class="logo-sub">Sayan</span></div>
+      <div class="logo-item"><span class="logo-name">Bvlgari</span><span class="logo-sub">Uluwatu</span></div>
+      <div class="logo-item"><span class="logo-name">Mandapa</span><span class="logo-sub">Reserve</span></div>
+      <div class="logo-item"><span class="logo-name">Alila</span><span class="logo-sub">Manggis</span></div>
+      <div class="logo-item"><span class="logo-name">Six Senses</span><span class="logo-sub">Uluwatu</span></div>
+      <div class="logo-item"><span class="logo-name">Capella</span><span class="logo-sub">Ubud</span></div>
+      <!-- duplicate set for seamless loop -->
+      <div class="logo-item" aria-hidden="true"><span class="logo-name">Amankila</span><span class="logo-sub">Manggis</span></div>
+      <div class="logo-item" aria-hidden="true"><span class="logo-name">COMO Uma</span><span class="logo-sub">Ubud</span></div>
+      <div class="logo-item" aria-hidden="true"><span class="logo-name">Four Seasons</span><span class="logo-sub">Sayan</span></div>
+      <div class="logo-item" aria-hidden="true"><span class="logo-name">Bvlgari</span><span class="logo-sub">Uluwatu</span></div>
+      <div class="logo-item" aria-hidden="true"><span class="logo-name">Mandapa</span><span class="logo-sub">Reserve</span></div>
+      <div class="logo-item" aria-hidden="true"><span class="logo-name">Alila</span><span class="logo-sub">Manggis</span></div>
+      <div class="logo-item" aria-hidden="true"><span class="logo-name">Six Senses</span><span class="logo-sub">Uluwatu</span></div>
+      <div class="logo-item" aria-hidden="true"><span class="logo-name">Capella</span><span class="logo-sub">Ubud</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="wrap about-single">
+    <div class="about-body reveal">
+      <p class="eyebrow" data-i18n="about.eyebrow">Who we are</p>
+      <h2 style="margin:20px 0 26px" data-i18n="about.title">A workshop where wood is given a second life.</h2>
+      <p class="lead" data-i18n="about.p2">Pelangi Art Shop is a furniture company founded in 2005 in Bali. We create furniture for people who measure value in decades: villa owners, hotel owners, restaurant owners, and clients who want one quality piece, not ten that won't last.</p>
+      <p data-i18n="about.p3">We have been trusted by some of Bali's most popular villa and resort owners. Our fast, efficient, and reliable teamwork is why Pelangi is the perfect partner for your business.</p>
+      <div style="margin-top:30px"><a class="btn-text" href="index.html#process"><span data-i18n="proc.eyebrow">Process &amp; Craftsmanship</span><svg width="16" height="10" viewBox="0 0 16 10" fill="none"><path d="M11 1l4 4-4 4M15 5H1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    </div>
+    <blockquote class="about-pull reveal" data-d="1">
+      <p data-i18n="about.q">“The teak chooses the piece. We only listen.”</p>
+      <span class="qby" data-i18n="about.qby">— Workshop philosophy</span>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="section section-dark" id="process">
+  <div class="wrap">
+    <div class="col-head reveal" style="margin-bottom:60px">
+      <p class="eyebrow" data-i18n="proc.eyebrow">Process &amp; Craftsmanship</p>
+      <h2 data-i18n="proc.title">Four stages, no shortcuts.</h2>
+      <p class="lead" data-i18n="proc.lead">From raw log to oiled finish, each piece passes through the same disciplined hands.</p>
+    </div>
+    <div class="proc-grid">
+      <div class="proc-step reveal"><span class="idx">01</span><h3 data-i18n="proc.1t">Wood selection</h3><p data-i18n="proc.1d">Grade-A solid teak, kiln-dried and chosen for grain, stability, and character.</p><div class="dot"></div></div>
+      <div class="proc-step reveal" data-d="1"><span class="idx">02</span><h3 data-i18n="proc.2t">Joinery &amp; build</h3><p data-i18n="proc.2d">Traditional mortise-and-tenon joints, cut to fit — strength without metal fasteners.</p><div class="dot"></div></div>
+      <div class="proc-step reveal" data-d="2"><span class="idx">03</span><h3 data-i18n="proc.3t">Shaping &amp; sanding</h3><p data-i18n="proc.3d">Hand-shaped curves and progressive sanding until the surface reads like silk.</p><div class="dot"></div></div>
+      <div class="proc-step reveal" data-d="3"><span class="idx">04</span><h3 data-i18n="proc.4t">Natural finishing</h3><p data-i18n="proc.4d">Penetrating natural oils that deepen the grain and let the teak breathe and age beautifully.</p><div class="dot"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CATALOG PREVIEW ============ -->
+<section class="section section-sand">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="col-head">
+        <p class="eyebrow" data-i18n="cat.eyebrow">Catalog</p>
+        <h2 data-i18n="cat.title">Five collections, endlessly bespoke.</h2>
+      </div>
+    </div>
+    <div class="cat-grid">
+      <article class="cat-card cat-feature reveal">
+        <div class="cat-thumb"><img src="media/catalog/sofas.jpg" alt="Solid teak modern sofa set in a Bali garden" loading="lazy"><span class="cat-badge">01</span></div>
+        <div class="cat-body">
+          <div class="cat-top"><h3 data-i18n="cat.sofa">Modern Sofas</h3></div>
+          <p data-i18n="cat.sofa.d">Low, grounded frames in solid teak with custom upholstery.</p>
+          <div class="cat-actions">
+            <a class="cat-dl" href="catalogs/sofas.pdf" download target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 1v9m0 0L4.5 6.5M8 10l3.5-3.5M2 13h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="cp.dl.get">Download PDF</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="cat-card reveal" data-d="1">
+        <div class="cat-thumb"><img src="media/catalog/chairs.jpg" alt="Teak and rattan chair in a styled kitchen" loading="lazy"><span class="cat-badge">02</span></div>
+        <div class="cat-body">
+          <div class="cat-top"><h3 data-i18n="cat.chair">Chairs</h3></div>
+          <p data-i18n="cat.chair.d">Lounge, dining, and accent chairs shaped by hand.</p>
+          <div class="cat-actions">
+            <a class="cat-dl" href="catalogs/chairs.pdf" download target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 1v9m0 0L4.5 6.5M8 10l3.5-3.5M2 13h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="cp.dl.get">Download PDF</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="cat-card reveal">
+        <div class="cat-thumb"><img src="media/catalog/tables.jpg" alt="Fluted teak coffee table in a living room" loading="lazy"><span class="cat-badge">03</span></div>
+        <div class="cat-body">
+          <div class="cat-top"><h3 data-i18n="cat.table">Tables</h3></div>
+          <p data-i18n="cat.table.d">Dining and coffee tables on live-edge or clean slabs.</p>
+          <div class="cat-actions">
+            <a class="cat-dl" href="catalogs/tables.pdf" download target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 1v9m0 0L4.5 6.5M8 10l3.5-3.5M2 13h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="cp.dl.get">Download PDF</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="cat-card reveal" data-d="1">
+        <div class="cat-thumb"><img src="media/catalog/cabinets.jpg" alt="Teak and rattan sideboard styled with mirror and flowers" loading="lazy"><span class="cat-badge">04</span></div>
+        <div class="cat-body">
+          <div class="cat-top"><h3 data-i18n="cat.storage">Cabinets &amp; Storage</h3></div>
+          <p data-i18n="cat.storage.d">Sideboards, wardrobes, and shelving built to architecture.</p>
+          <div class="cat-actions">
+            <a class="cat-dl" href="catalogs/cabinets.pdf" download target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 1v9m0 0L4.5 6.5M8 10l3.5-3.5M2 13h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="cp.dl.get">Download PDF</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="cat-card reveal" data-d="2">
+        <div class="cat-thumb"><img src="media/catalog/beds-villa.jpg" alt="Solid teak platform bed in a bright Bali villa bedroom" loading="lazy"><span class="cat-badge">05</span></div>
+        <div class="cat-body">
+          <div class="cat-top"><h3 data-i18n="cat.bed">Bedframes</h3></div>
+          <p data-i18n="cat.bed.d">Headboards and platforms with quiet, solid presence.</p>
+          <div class="cat-actions">
+            <a class="cat-dl" href="catalogs/beds.pdf" download target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 1v9m0 0L4.5 6.5M8 10l3.5-3.5M2 13h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="cp.dl.get">Download PDF</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PARALLAX TILT GALLERY ============ -->
+<section class="section pgallery" id="gallery-feature">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="col-head">
+        <p class="eyebrow" data-i18n="gal.eyebrow">Selected Projects</p>
+        <h2 data-i18n="gal.title">Living rooms that earned their teak.</h2>
+        <p class="lead" data-i18n="gal.lead">Completed installations in villas and boutique stays across Bali and beyond.</p>
+      </div>
+      <a class="btn-text" href="gallery.html"><span data-i18n="gal.viewall">See all projects</span><svg width="16" height="10" viewBox="0 0 16 10" fill="none"><path d="M11 1l4 4-4 4M15 5H1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+
+    <div class="pgallery-grid">
+      <div class="pg-col" data-speed="34">
+        <a class="tilt-card ar-43" href="gallery.html" data-tilt>
+          <div class="tilt-media"><img src="media/catalog/sofas.jpg" alt="Solid teak sofa set in a Bali villa living room" loading="lazy"></div>
+          <span class="tilt-glare"></span>
+          <span class="tilt-cap" data-i18n="pg.cap1">Villa living room · Ubud</span>
+        </a>
+        <a class="tilt-card ar-34" href="gallery.html" data-tilt>
+          <div class="tilt-media"><img src="media/catalog/beds.jpg" alt="Carved teak bedframe in a Seminyak suite" loading="lazy"></div>
+          <span class="tilt-glare"></span>
+          <span class="tilt-cap" data-i18n="pg.cap2">Bedframe · Seminyak suite</span>
+        </a>
+      </div>
+
+      <div class="pg-col mid" data-speed="-52">
+        <a class="tilt-card ar-916" href="gallery.html" data-tilt>
+          <div class="tilt-media"><img src="media/catalog/tables.jpg" alt="Fluted teak dining and coffee tables, Canggu" loading="lazy"></div>
+          <span class="tilt-glare"></span>
+          <span class="tilt-cap" data-i18n="pg.cap3">Teak dining set · Canggu</span>
+        </a>
+      </div>
+
+      <div class="pg-col" data-speed="28">
+        <a class="tilt-card ar-45" href="gallery.html" data-tilt>
+          <div class="tilt-media"><img src="media/catalog/chairs.jpg" alt="Hand-shaped teak lounge chair, Uluwatu" loading="lazy"></div>
+          <span class="tilt-glare"></span>
+          <span class="tilt-cap" data-i18n="pg.cap4">Lounge chair · Uluwatu</span>
+        </a>
+        <a class="tilt-card ar-43" href="gallery.html" data-tilt>
+          <div class="tilt-media"><img src="media/catalog/cabinets.jpg" alt="Teak sideboard styled in a Sanur residence" loading="lazy"></div>
+          <span class="tilt-glare"></span>
+          <span class="tilt-cap" data-i18n="pg.cap5">Lumbung sideboard · Sanur</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIAL ============ -->
+<section class="section section-sand testimonial">
+  <span class="t-quote-mark" aria-hidden="true">”</span>
+  <span class="t-spotlight" aria-hidden="true"></span>
+  <div class="wrap">
+    <p class="eyebrow reveal" style="margin-bottom:46px" data-i18n="test.eyebrow">In their words</p>
+    <div class="test-grid">
+      <div class="test-main reveal">
+        <blockquote>
+          <p class="test-q t-words" data-i18n="test.q">“We furnished an entire villa with Pelangi. Two years of salt air and humidity, and every piece looks better than the day it arrived. This is furniture you hand down.”</p>
+          <div class="test-meta">
+            <div class="test-avatar"><img src="media/avatars/marianne-photo.jpg" alt="Marianne D., villa owner in Ubud" loading="lazy"></div>
+            <div><div class="test-by" data-i18n="test.by">Marianne D.</div><div class="test-role" data-i18n="test.role">Villa owner · Ubud</div></div>
+          </div>
+        </blockquote>
+      </div>
+      <div class="test-side reveal" data-d="1">
+        <blockquote>
+          <p class="test-q" data-i18n="test.q2">“Honest materials, real craftsmanship, and a team that actually answers on WhatsApp. Rare combination.”</p>
+          <div class="test-meta" style="margin-top:20px">
+            <div><div class="test-by" data-i18n="test.by2">Andreas K.</div><div class="test-role" data-i18n="test.role2">Boutique hotelier · Canggu</div></div>
+          </div>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BAND ============ -->
+<section class="section section-dark cta-band">
+  <div class="wrap">
+    <div class="col-head center reveal">
+      <p class="eyebrow no-rule" data-i18n="cta.eyebrow">Start a commission</p>
+      <h2 data-i18n="cta.title">Tell us what you're imagining.</h2>
+      <p class="lead" data-i18n="cta.lead">Send a photo, a sketch, or a room measurement. We'll reply on WhatsApp with ideas, timeline, and a clear quote.</p>
+      <a class="btn btn-wa" data-wa="general" href="#" style="background-color: rgb(43, 160, 45)">
+        <svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.4-5.6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-1.9-1.2 7.3 7.3 0 0 1-1.4-1.7c-.1-.2 0-.4.1-.5l.4-.4.2-.4v-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.2.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.4-.2Z"/></svg>
+        <span data-i18n="cta.btn">Chat with the workshop</span>
+      </a>
+      <p class="cta-foot" data-i18n="foot.wa" style="font-family: &quot;Hanken Grotesk&quot;">Made-to-order · Reply within 24h</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <svg class="mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M2 20a10 10 0 0 1 20 0" stroke="#C9A668" stroke-width="2.1"/>
+            <path d="M6 20a6 6 0 0 1 12 0" stroke="#B0843F" stroke-width="2.1"/>
+            <path d="M10 20a2 2 0 0 1 4 0" stroke="#946B2C" stroke-width="2.1"/>
+          </svg>
+          Pelangi Art Shop
+        </a>
+        <p data-i18n="foot.tag">Custom solid-teak furniture, handmade in Bali for villas and boutique properties worldwide.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="foot.explore">Explore</h4>
+        <ul>
+          <li><a href="index.html#about" data-i18n="nav.about">About</a></li>
+          <li><a href="index.html#process" data-i18n="nav.process">Craftsmanship</a></li>
+          <li><a href="catalog.html" data-i18n="nav.catalog">Catalog</a></li>
+          <li><a href="gallery.html" data-i18n="nav.gallery">Projects</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="foot.visit">Visit</h4>
+        <ul>
+          <li><span data-i18n="co.addr.d">Jl. Teuku Umar Barat No.130, Kerobokan Kelod,<br>Badung, Bali 80361</span></li>
+          <li data-i18n="foot.hours">Mon–Sat · 9.00–17.00 WITA</li>
+          <li><a data-wa="general" href="#" data-i18n="nav.wa">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="foot.rights">© 2026 Pelangi Art Shop. Crafted in Bali.</span>
+      <span>Bahasa Indonesia / English</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="i18n.js"></script>
+<script src="site.js"></script>
+<script src="interactions.js"></script>
+<script src="gallery-fx.js"></script>
+<script src="testimonial-fx.js"></script>
+<script src="about-fx.js"></script>
+</body>
+</html>
