@@ -58,6 +58,17 @@ const I18N = {
   "about.ph":     { en: "Workshop & team photo", id: "Foto bengkel & tim" },
   "about.gallery":{ en: "From the workshop floor", id: "Dari lantai bengkel" },
 
+  /* ---------- WHY CHOOSE US ---------- */
+  "why.eyebrow":  { en: "Our Business Value", id: "Nilai Bisnis Kami" },
+  "why.title":    { en: "Why choose us?", id: "Mengapa memilih kami?" },
+  "why.lead":     { en: "Two decades of joinery, honest materials, and a team that treats every commission like its own home. Here's what working with Pelangi gives you.", id: "Dua dekade keahlian kayu, material yang jujur, dan tim yang memperlakukan setiap pesanan seperti rumah sendiri. Inilah yang Anda dapatkan saat bekerja dengan Pelangi." },
+  "why.i1":       { en: "Bespoke, creative designs", id: "Desain bespoke yang kreatif" },
+  "why.i2":       { en: "Professional team, 20+ years", id: "Tim profesional, 20+ tahun" },
+  "why.i3":       { en: "Fast & quality workmanship", id: "Pengerjaan cepat & berkualitas" },
+  "why.i4":       { en: "Built with love & care", id: "Dibuat dengan cinta & perhatian" },
+  "why.i5":       { en: "Grade-A solid teak only", id: "Hanya jati solid Grade-A" },
+  "why.i6":       { en: "And many more", id: "Dan banyak lagi" },
+
   /* ---------- PROCESS ---------- */
   "proc.eyebrow": { en: "Process & Craftsmanship", id: "Proses & Pengerjaan" },
   "proc.title":   { en: "Four stages, no shortcuts.", id: "Empat tahap, tanpa jalan pintas." },

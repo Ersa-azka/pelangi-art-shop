@@ -571,3 +571,53 @@
   .gal-grid { grid-template-columns: 1fr 1fr; }
   .gal-item, .gal-item.wide, .gal-item.tall { grid-column: span 1; }
 }
+
+/* ---------- Why Choose Us ---------- */
+.why-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(36px, 6vw, 80px);
+  align-items: center;
+}
+.why-list {
+  list-style: none; margin: 34px 0 0; padding: 0;
+  display: grid; gap: 4px;
+}
+.why-item {
+  display: flex; align-items: center; gap: 13px;
+  font-size: 18px; color: var(--ink);
+  padding: 8px 0;
+  transition: transform .3s var(--ease), color .3s var(--ease);
+}
+.why-item:hover { transform: translateX(6px); color: var(--teak); }
+.why-check {
+  flex: none; width: 24px; height: 24px;
+  display: inline-flex; align-items: center; justify-content: center;
+  color: #2BA02D;
+  transition: transform .3s var(--ease);
+}
+.why-check svg { width: 23px; height: 23px; }
+.why-item:hover .why-check { transform: scale(1.15); }
+
+.why-media {
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+.why-media img {
+  width: 100%; height: 100%;
+  aspect-ratio: 4 / 5; object-fit: cover;
+  transition: transform .8s var(--ease);
+}
+.why-media:hover img { transform: scale(1.045); }
+.why-frame {
+  position: absolute; inset: 14px;
+  border: 1px solid rgba(244, 238, 226, 0.45);
+  pointer-events: none;
+}
+
+@media (max-width: 860px) {
+  .why-grid { grid-template-columns: 1fr; gap: 38px; }
+  .why-media img { aspect-ratio: 16 / 10; }
+}
